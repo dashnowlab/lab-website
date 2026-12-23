@@ -1,3 +1,9 @@
+- id: doi:10.1101/gr.281369.125
+  image: https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b961/12632538/5316a094aab7/nihpp-2025.10.07.678589v1-f0001.jpg
+
+- id: doi:10.37044/osf.io/z6pmg_v1
+  image: https://fritzsedlazeck.github.io/assets/img/hackathon2026.png
+
 - id: doi:10.1186/s13073-026-01729-4
   title: Multiomic approaches identify a rare CCG repeat expansion in BCLAF3 in neurodevelopmental
     disorders
@@ -26,6 +32,9 @@
 - id: doi:https://doi.org/10.1016/j.ajhg.2026.03.020
   title: Defining a tandem repeat catalog and variation clusters for genome-wide analyses and population databases
   image: https://www.cell.com/cms/10.1016/j.ajhg.2026.03.020/asset/af1a51ec-71f0-4d76-8488-d6238b34ce7d/main.assets/gr2_lrg.jpg
+  tags:
+  - long reads
+  - short reads
 
 - id: doi:10.1093/genetics/iyag080
   title: The selective dynamics of interruptions at short tandem repeats
@@ -56,6 +65,8 @@
   image: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41525-021-00227-3/MediaObjects/41525_2021_227_Fig2_HTML.png?as=webp
 
 - id: 'isbn:9781491922941'
+  title: Elegant SciPy
+  publisher: O'Reilly Media, Inc.
   date: '2017-11-08'
   image: images/elegantscipy-cover.jpg
   authors:
@@ -181,15 +192,6 @@
   - STRs
   - VNTRs
 
-- id: doi:10.1101/2024.10.04.615514
-  image: https://www.biorxiv.org/content/biorxiv/early/2024/10/05/2024.10.04.615514/F2.large.jpg
-  buttons:
-  - type: paper
-    link: https://www.biorxiv.org/content/10.1101/2024.10.04.615514v1
-  tags:
-  - long reads
-  - short reads
-
 - id: doi:10.1038/s41592-025-02750-y
   title: 'The Platinum Pedigree: a long-read benchmark for genetic variants'
   image: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41592-025-02750-y/MediaObjects/41592_2025_2750_Fig1_HTML.png?as=webp
@@ -231,11 +233,6 @@
   - VNTRs
   - mutation rates
 
-- id: doi:10.1101/2025.06.09.658724
-  image: https://www.biorxiv.org/content/biorxiv/early/2025/06/12/2025.06.09.658724/F1.large.jpg
-
 - id: doi:10.1016/j.gim.2025.101462
   image: images/UDN-STR-paper.png
 
-- id: doi:10.1101/2025.10.07.678589
-  image: https://www.biorxiv.org/content/biorxiv/early/2025/10/09/2025.10.07.678589/F1.large.jpg

@@ -44,11 +44,11 @@
 
 - title: Understanding somatic mosaicism at tandem repeat loci
   image: https://www.biorxiv.org/content/biorxiv/early/2025/10/09/2025.10.07.678589/F1.large.jpg
-  link: https://www.biorxiv.org/content/10.1101/2025.10.07.678589v1
+  link: https://doi.org/10.1101/gr.281369.125
   buttons:
     - type: paper
       text: FMR1 brain mosaicism paper
-      link: https://doi.org/g96jmx
+      link: https://doi.org/10.1101/gr.281369.125
     - type: paper
       text: Review
       link: https://doi.org/g883tw
