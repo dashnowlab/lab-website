@@ -1,5 +1,119 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.1101/gr.281369.125
+  title: "Long-read sequencing reveals extensive\n                    <i>FMR1</i>\n\
+    \                    somatic mosaicism in Fragile X\u2013associated tremor/ataxia\
+    \ syndrome in human brain"
+  authors:
+  - Anna Dischler
+  - Akshay Avvaru
+  - Susana Lopez-Ignacio
+  - Brett Dufour
+  - Cristina Lau
+  - Martin W Breuss
+  - "Ver\xF3nica Mart\xEDnez Cerde\xF1o"
+  - Harriet Dashnow
+  - Caroline M Dias
+  publisher: Genome Research
+  date: '2026-12-21'
+  link: https://doi.org/hczq9k
+  orcid: 0000-0001-8433-6270
+  plugin: orcid.py
+  file: orcid.yaml
+- id: doi:10.37044/osf.io/z6pmg_v1
+  title: The 2026 Baylor College of Medicine Structural Variant Hackathon
+  authors:
+  - Liedewei Van de Vondel
+  - Ilaha Huseynli
+  - Gerald McCollam
+  - Vy Dang
+  - Fangfei Guo
+  - Mahrukh Saddiquee
+  - Numrah Fadra
+  - Abrar Abir
+  - Miguel Angel Trejo Acosta
+  - Amit Shenoy
+  - Bishnu Adhikari
+  - Daniel P. Agustinho
+  - Elbay Aliyev
+  - Hiba Ben Aribi
+  - Garrison Arner
+  - Akshay Kumar Avvaru
+  - Muteeba Azhar
+  - Don A. Baldwin
+  - Nilabja Bhattacharjee
+  - Anna Sokolova
+  - Jennifer Lu
+  - Keri Callegari
+  - Maria Fernanda Cardenas
+  - Steven Chen
+  - Nikhil Damle
+  - Harriet Dashnow
+  - Eric. T. Dawson
+  - German Demidov
+  - Neda Ghohabi Esfahani
+  - Oluwaseun Akinsulire
+  - Qichen Fu
+  - Gavin Monahan
+  - Muiz M. Hamza
+  - Shakhaowat Hossain
+  - Kobe Howcroft
+  - Ayman Hussein
+  - Ahyeon Hwang
+  - Alisa Iakupova
+  - Bharati Jadhav
+  - Senthilkumar Kailasam
+  - Linh Nguyen
+  - Divya Kalra
+  - Taimoor Khan
+  - Daniil A. Khlebnikov
+  - Natalie Kokroko
+  - Garth Kong
+  - "J\u0119drzej Kubica"
+  - Chantera Lazard
+  - Alexander W. Lehr
+  - Yunjia Liu
+  - Suhasini Lulla
+  - Lynn Ly
+  - Medhat Mahmoud
+  - Sina Majidian
+  - Tuneer R. Mallick
+  - "Cecilia Math\xF3"
+  - Rajarshi Mondal
+  - Katrina Newcomer
+  - Phuc Nguyen
+  - Michael Olufemi
+  - Carlo Pecoraro
+  - Ryan King Perez
+  - Susanne Pfeifer
+  - Francesco Picchi
+  - Felix Quintana
+  - Suraj Nario Ramchand
+  - Priti Rooj
+  - Ammara Saleem
+  - Arijita Sarkar
+  - Andrew Scouten
+  - Anukrati Sharma
+  - Abdul Shiwoku
+  - Tamana Sisodiya
+  - "Mart\xEDn E. Garc\xEDa Sol\xE1"
+  - Gobikrishnan Subramaniam
+  - Sriram Sudarsanam
+  - Nhat Quang Tran
+  - Jordi Valls-Margarit
+  - Dang Khoi Vu
+  - Jingyue Wu
+  - Xia Wu
+  - Aisha Yousaf
+  - Xinchang Zheng
+  - Fritz J Sedlazeck
+  - Ben Busby
+  publisher: Center for Open Science
+  date: '2026-12-03'
+  link: https://doi.org/hczrf9
+  orcid: 0000-0001-8433-6270
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1038/s41586-026-10438-2
   title: Tandem repeat variation shapes immune cell type-specific gene expression
   authors:
